@@ -3,7 +3,7 @@
 -----
 Hello there, I'm studying as a backend engineer.
 
-Website: <a href="https://overwindow.com/" target="_blank">www.overwindow.com</a>
+Website: <a href="https://overwindow.github.io/" target="_blank">www.overwindow.com</a>
 
 Mail: overwindow@khu.ac.kr
 
